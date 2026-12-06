@@ -1,0 +1,21 @@
+model,city,shadow_free_images,images_with_false_alarm,false_alarm_pixel_pct
+Brightness threshold,chicago,11,5,1.7565
+Brightness threshold,miami,37,22,29.7196
+Brightness threshold,phoenix,21,17,2.9448
+Brightness threshold,all,69,44,17.1129
+Otsu (per image),chicago,11,0,0.0
+Otsu (per image),miami,37,0,0.0
+Otsu (per image),phoenix,21,2,3.5604
+Otsu (per image),all,69,2,1.0836
+K-means,chicago,11,1,0.0002
+K-means,miami,37,0,0.0
+K-means,phoenix,21,7,1.1068
+K-means,all,69,8,0.3369
+Logistic regression,chicago,11,4,0.8683
+Logistic regression,miami,37,6,0.0638
+Logistic regression,phoenix,21,12,0.1419
+Logistic regression,all,69,22,0.2158
+Neural network,chicago,11,2,0.6464
+Neural network,miami,37,9,0.1566
+Neural network,phoenix,21,9,0.0624
+Neural network,all,69,20,0.206

@@ -1,0 +1,6 @@
+method,rmse_in_shadow,rmse_ci_low,rmse_ci_high,rmse_edge_ring,rmse_edge_ring_hard_edge,images,regions_borrowed,regions
+no correction,52.71,49.967,55.465,14.962,0.0,89,0,7035
+"mean+std matching, true mask",14.946,13.822,16.074,16.875,20.605,89,184,7035
+"border gain without matte, true mask",13.219,12.322,14.131,14.962,0.0,89,1079,7035
+"border gain, true mask",13.185,12.315,14.067,9.327,10.969,89,1079,7035
+"border gain, predicted mask",31.892,28.98,35.02,14.523,,89,1209,7035

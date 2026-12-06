@@ -1,0 +1,28 @@
+model,train_city,test_city,precision,recall,f1,f1_target_cutoff_oracle
+K-means,chicago,chicago,0.657,0.7656,0.7072,
+K-means,chicago,miami,0.6815,0.6429,0.6616,
+K-means,chicago,phoenix,0.5063,0.6717,0.5774,
+K-means,miami,chicago,0.5571,0.8176,0.6626,
+K-means,miami,miami,0.6394,0.741,0.6865,
+K-means,miami,phoenix,0.381,0.7432,0.5038,
+K-means,phoenix,chicago,0.6777,0.7212,0.6988,
+K-means,phoenix,miami,0.6889,0.615,0.6498,
+K-means,phoenix,phoenix,0.545,0.629,0.584,
+Logistic regression,chicago,chicago,0.6289,0.8483,0.7223,
+Logistic regression,chicago,miami,0.6759,0.6843,0.6801,0.6982
+Logistic regression,chicago,phoenix,0.5664,0.0444,0.0823,0.2881
+Logistic regression,miami,chicago,0.5395,0.8366,0.656,0.656
+Logistic regression,miami,miami,0.6714,0.7834,0.723,
+Logistic regression,miami,phoenix,0.5108,0.1465,0.2277,0.4261
+Logistic regression,phoenix,chicago,0.5315,0.8171,0.6441,0.6397
+Logistic regression,phoenix,miami,0.4624,0.7533,0.5731,0.6077
+Logistic regression,phoenix,phoenix,0.5815,0.7302,0.6474,
+Neural network,chicago,chicago,0.7365,0.7827,0.7589,
+Neural network,chicago,miami,0.6479,0.4692,0.5442,0.6012
+Neural network,chicago,phoenix,0.4342,0.0071,0.014,0.2307
+Neural network,miami,chicago,0.6746,0.763,0.7161,0.7153
+Neural network,miami,miami,0.7225,0.8007,0.7596,
+Neural network,miami,phoenix,0.6228,0.0999,0.1721,0.393
+Neural network,phoenix,chicago,0.6395,0.6779,0.6581,0.6611
+Neural network,phoenix,miami,0.6172,0.5827,0.5995,0.6435
+Neural network,phoenix,phoenix,0.685,0.6636,0.6741,

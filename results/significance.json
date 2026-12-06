@@ -1,0 +1,196 @@
+{
+  "interval_level": 0.9916666666666667,
+  "n_boot": 10000,
+  "resampling_unit": "sampling session, within city",
+  "test_sessions": {
+    "chicago": 30,
+    "miami": 30,
+    "phoenix": 15
+  },
+  "paired_bootstrap_f1_differences": {
+    "Neural network - Logistic regression": {
+      "diff": 0.03947152632757245,
+      "ci_low": 0.02976240985439163,
+      "ci_high": 0.04823485333162684
+    },
+    "Neural network - K-means": {
+      "diff": 0.06496941553621194,
+      "ci_low": 0.04008208582408309,
+      "ci_high": 0.08863772888380883
+    },
+    "Logistic regression - K-means": {
+      "diff": 0.02549788920863949,
+      "ci_low": 0.0028757452097198854,
+      "ci_high": 0.04864784423259888
+    },
+    "K-means - Brightness threshold": {
+      "diff": 0.15539335750133654,
+      "ci_low": 0.1063250727418706,
+      "ci_high": 0.20344432431207626
+    },
+    "K-means - Otsu (per image)": {
+      "diff": 0.20605257913626246,
+      "ci_low": 0.18022849245076433,
+      "ci_high": 0.2339542527127358
+    },
+    "Brightness threshold - Otsu (per image)": {
+      "diff": 0.05065922163492592,
+      "ci_low": 0.0032380629866190606,
+      "ci_high": 0.10159812829779005
+    }
+  },
+  "per_city_paired_differences": {
+    "chicago": {
+      "Neural network - Logistic regression": {
+        "diff": 0.05440638119236507,
+        "ci_low": 0.04302949824232247,
+        "ci_high": 0.06667188132331982
+      },
+      "Neural network - K-means": {
+        "diff": 0.034341455838830415,
+        "ci_low": 0.013294981206938006,
+        "ci_high": 0.05754658534363359
+      },
+      "Logistic regression - K-means": {
+        "diff": -0.020064925353534657,
+        "ci_low": -0.04506356052574374,
+        "ci_high": 0.004736658590132536
+      },
+      "K-means - Brightness threshold": {
+        "diff": 0.09641514713408428,
+        "ci_low": 0.059883065865434855,
+        "ci_high": 0.13422689417258635
+      },
+      "K-means - Otsu (per image)": {
+        "diff": 0.2603793125323392,
+        "ci_low": 0.2202695773039875,
+        "ci_high": 0.3074447189925986
+      },
+      "Brightness threshold - Otsu (per image)": {
+        "diff": 0.16396416539825492,
+        "ci_low": 0.11511370766095919,
+        "ci_high": 0.21561685398163452
+      }
+    },
+    "miami": {
+      "Neural network - Logistic regression": {
+        "diff": 0.00866613367648017,
+        "ci_low": -0.00646183077848108,
+        "ci_high": 0.02419473596073007
+      },
+      "Neural network - K-means": {
+        "diff": 0.085379722854383,
+        "ci_low": 0.023311126236803623,
+        "ci_high": 0.14173491745889333
+      },
+      "Logistic regression - K-means": {
+        "diff": 0.07671358917790283,
+        "ci_low": 0.024625394324368995,
+        "ci_high": 0.13053463681229457
+      },
+      "K-means - Brightness threshold": {
+        "diff": 0.2755345654956593,
+        "ci_low": 0.1692105817629507,
+        "ci_high": 0.36974394833152746
+      },
+      "K-means - Otsu (per image)": {
+        "diff": 0.08424987390125505,
+        "ci_low": 0.046380577852057354,
+        "ci_high": 0.12547631812331628
+      },
+      "Brightness threshold - Otsu (per image)": {
+        "diff": -0.19128469159440425,
+        "ci_low": -0.28245287171149364,
+        "ci_high": -0.08665792753847718
+      }
+    },
+    "phoenix": {
+      "Neural network - Logistic regression": {
+        "diff": 0.06315134279866197,
+        "ci_low": 0.04411414934181228,
+        "ci_high": 0.08107109072965507
+      },
+      "Neural network - K-means": {
+        "diff": 0.07956999990556213,
+        "ci_low": 0.044397182731117486,
+        "ci_high": 0.11601069919791443
+      },
+      "Logistic regression - K-means": {
+        "diff": 0.01641865710690016,
+        "ci_low": -0.028584940754078938,
+        "ci_high": 0.05926699047316072
+      },
+      "K-means - Brightness threshold": {
+        "diff": 0.0201598440302867,
+        "ci_low": -0.01152708375078795,
+        "ci_high": 0.057612882643879336
+      },
+      "K-means - Otsu (per image)": {
+        "diff": 0.27696313017350543,
+        "ci_low": 0.23874159153694294,
+        "ci_high": 0.3250286233094817
+      },
+      "Brightness threshold - Otsu (per image)": {
+        "diff": 0.25680328614321873,
+        "ci_low": 0.2112292195172279,
+        "ci_high": 0.3175947862628145
+      }
+    }
+  },
+  "seed_robustness": {
+    "K-means": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_f1": [
+        0.6624544699365396,
+        0.6574075231860246,
+        0.6582273611174537,
+        0.6632155041138904,
+        0.655918262854679
+      ],
+      "mean": 0.6594446242417175,
+      "sd": 0.003215021033126813
+    },
+    "Logistic regression": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_f1": [
+        0.687952359145179,
+        0.6866171571468129,
+        0.6863351784447701,
+        0.6842471824787212,
+        0.6854145235581981
+      ],
+      "mean": 0.6861132801547363,
+      "sd": 0.0013834669968042885
+    },
+    "Neural network": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_f1": [
+        0.7274238854727515,
+        0.7274137871713191,
+        0.7318755407279235,
+        0.7295511398778568,
+        0.7330124193135558
+      ],
+      "mean": 0.7298553545126814,
+      "sd": 0.002550198512849544
+    }
+  }
+}

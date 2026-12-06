@@ -1,0 +1,79 @@
+{
+  "split": "test",
+  "images": 89,
+  "n_boot": 10000,
+  "interval_level": 0.9916666666666667,
+  "resampling": "sampling sessions within each city",
+  "matte_below_half_share": 0.07867975540714682,
+  "comparisons": [
+    {
+      "other": "mean+std matching, true mask",
+      "measure": "rmse_in_shadow",
+      "other_minus_default": 1.76079602723711,
+      "ci_low": 1.1387886332611483,
+      "ci_high": 2.413617486652324,
+      "default_better_on": 73,
+      "images": 89
+    },
+    {
+      "other": "mean+std matching, true mask",
+      "measure": "rmse_edge_ring",
+      "other_minus_default": 7.548430882143171,
+      "ci_low": 6.60122929663588,
+      "ci_high": 8.533979931170546,
+      "default_better_on": 89,
+      "images": 89
+    },
+    {
+      "other": "mean+std matching, true mask",
+      "measure": "rmse_edge_ring_hard_edge",
+      "other_minus_default": 9.636585993713208,
+      "ci_low": 8.451033686531915,
+      "ci_high": 10.865668561394562,
+      "default_better_on": 88,
+      "images": 89
+    },
+    {
+      "other": "border gain without matte, true mask",
+      "measure": "rmse_in_shadow",
+      "other_minus_default": 0.03426743625255113,
+      "ci_low": -0.47618698531931114,
+      "ci_high": 0.5515241957079804,
+      "default_better_on": 52,
+      "images": 89
+    },
+    {
+      "other": "border gain without matte, true mask",
+      "measure": "rmse_edge_ring",
+      "other_minus_default": 5.63477708784382,
+      "ci_low": 4.718351843766062,
+      "ci_high": 6.519837240739302,
+      "default_better_on": 82,
+      "images": 89
+    },
+    {
+      "other": "border gain without matte, true mask",
+      "measure": "rmse_edge_ring_hard_edge",
+      "other_minus_default": -10.968762770127714,
+      "ci_low": -11.946221043004963,
+      "ci_high": -10.021884825168714,
+      "default_better_on": 0,
+      "images": 89
+    }
+  ],
+  "real_mask_fringe_val": {
+    "chicago": {
+      "px1_darker_pct": 14.075136184692383,
+      "px2_darker_pct": 4.669582843780518
+    },
+    "miami": {
+      "px1_darker_pct": 18.354719161987305,
+      "px2_darker_pct": 8.47311019897461
+    },
+    "phoenix": {
+      "px1_darker_pct": 12.685340881347656,
+      "px2_darker_pct": 0.3514707088470459
+    }
+  },
+  "detector_f1_on_synthetic_photos": 0.6852431846717111
+}

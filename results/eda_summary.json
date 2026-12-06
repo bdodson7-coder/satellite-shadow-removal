@@ -1,0 +1,73 @@
+{
+  "chicago": {
+    "train": {
+      "images": 450,
+      "shadow_pct": 10.25,
+      "no_shadow_images": 75
+    },
+    "val": {
+      "images": 150,
+      "shadow_pct": 9.32,
+      "no_shadow_images": 25
+    },
+    "test": {
+      "images": 150,
+      "shadow_pct": 12.28,
+      "no_shadow_images": 11
+    }
+  },
+  "miami": {
+    "train": {
+      "images": 450,
+      "shadow_pct": 11.45,
+      "no_shadow_images": 124
+    },
+    "val": {
+      "images": 150,
+      "shadow_pct": 11.15,
+      "no_shadow_images": 36
+    },
+    "test": {
+      "images": 150,
+      "shadow_pct": 10.75,
+      "no_shadow_images": 37
+    }
+  },
+  "phoenix": {
+    "train": {
+      "images": 450,
+      "shadow_pct": 5.65,
+      "no_shadow_images": 63
+    },
+    "val": {
+      "images": 150,
+      "shadow_pct": 5.15,
+      "no_shadow_images": 17
+    },
+    "test": {
+      "images": 150,
+      "shadow_pct": 5.92,
+      "no_shadow_images": 21
+    }
+  },
+  "color_means": {
+    "chicago": {
+      "V_shadow": 0.3637351095676422,
+      "V_lit": 0.5595844388008118,
+      "blue_shadow": 0.3508235812187195,
+      "blue_lit": 0.32732298970222473
+    },
+    "miami": {
+      "V_shadow": 0.3763160705566406,
+      "V_lit": 0.5744774341583252,
+      "blue_shadow": 0.3858843743801117,
+      "blue_lit": 0.3407459557056427
+    },
+    "phoenix": {
+      "V_shadow": 0.30917587876319885,
+      "V_lit": 0.5509315729141235,
+      "blue_shadow": 0.27197375893592834,
+      "blue_lit": 0.27527815103530884
+    }
+  }
+}

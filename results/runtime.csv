@@ -1,0 +1,6 @@
+model,features,cleanup,train_sec,feature_ms_per_image,predict_ms_per_image
+Brightness threshold,brightness,True,0.0,15.6,5.3
+Otsu (per image),brightness,True,0.0,15.6,8.3
+K-means,color,True,0.0,15.6,60.5
+Logistic regression,color+context,True,0.3,36.4,14.1
+Neural network,color+context,True,7.0,36.4,25.4

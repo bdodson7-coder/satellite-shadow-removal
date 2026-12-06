@@ -1,0 +1,9 @@
+model,pixels_per_image,train_pixels,val_pixel_f1,train_sec
+Logistic regression,25,33750,0.6773,0.1
+Logistic regression,50,67500,0.6766,0.1
+Logistic regression,150,202500,0.677,0.3
+Logistic regression,500,675000,0.6756,1.2
+Neural network,25,33750,0.6945,1.2
+Neural network,50,67500,0.7084,2.0
+Neural network,150,202500,0.7222,7.1
+Neural network,500,675000,0.7284,30.5
