@@ -26,7 +26,6 @@ from evaluate import MODELS, post_fn
 import removal
 
 OUTSIDE = os.path.join(PROJECT, "data", "outside")
-SITE = os.path.join(DOCS, "assets", "outside")
 SIZE = 384                     # same patch size as ShadowTransfer
 GSD = 0.3                      # metres per pixel, same as the ShadowTransfer highres set
 # NAIP 2025, North Carolina, quarter-quad m_3508043_sw (covers the UNC Charlotte main campus), taken
@@ -100,23 +99,6 @@ def slug(name):
     return name.split()[0].lower().replace("-", "")
 
 
-def export_site(panels, best):
-    """Images and numbers for the website's outside-photo viewer (docs/assets/outside/)."""
-    os.makedirs(SITE, exist_ok=True)
-    jpg = lambda a, name: Image.fromarray(a).save(os.path.join(SITE, name), quality=88)
-    scenes = []
-    for (tag, label, hard, _), (_, _, img, masks, fixed) in zip(SCENES, panels):
-        jpg(img, f"{tag}_photo.jpg"); jpg(fixed, f"{tag}_removed.jpg")
-        for m in MODELS:
-            jpg((tint(img, masks[m]) * 255).astype(np.uint8), f"{tag}_{slug(m)}.jpg")
-        scenes.append({"tag": tag, "label": label, "hard": hard,
-                       "pct": {m: round(100 * float(masks[m].mean()), 2) for m in MODELS},
-                       "slug": {m: slug(m) for m in MODELS}})
-    data = {"date": "22 June 2025", "gsd": GSD, "item": ITEM, "removalModel": best, "scenes": scenes}
-    with open(os.path.join(SITE, "outside.js"), "w", encoding="utf8") as f:
-        f.write("window.OUTSIDE = " + json.dumps(data) + ";\n")
-
-
 def main():
     for tag, _, _, (col, row) in SCENES:
         fetch(tag, col, row)
@@ -152,7 +134,7 @@ def main():
                 ax.set_xlabel(f"{100 * masks[MODELS[c - 1]].mean():.0f}% marked", fontsize=10)
         axes[r, 0].set_ylabel(f"{label}\n({hard})", fontsize=11)
     fig.suptitle(f"Photos the models never saw: UNC Charlotte campus (NAIP, 22 June 2025, 0.3 m/pixel)\n"
-                 f"Showing {len(fig_panels)} of {len(SCENES)} scenes (all {len(SCENES)} in site viewer and CSV). "
+                 f"Showing {len(fig_panels)} of {len(SCENES)} scenes (all {len(SCENES)} in the CSV). "
                  "Yellow = pixels called shadow; no mask exists, so this is a visual check.", fontsize=12)
     os.makedirs(FIGS, exist_ok=True)
     fig_path = os.path.join(FIGS, "fig18_outside_photos.png")

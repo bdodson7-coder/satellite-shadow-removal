@@ -654,7 +654,7 @@ def figures(df, configs, selected, sel_key, tuning, per, groups, test_names, tra
     ax.set_title("F1 per test image (images with no shadow and no prediction excluded)")
     save(fig, "fig10_per_image_f1.png")
 
-    # fig11: example predictions as error overlays (same images as the removal figure and website)
+    # fig11: example predictions as error overlays (same images as the removal figure)
     show = ["Brightness threshold"] + MAIN
     ex = pick_examples()
     fig, ax = plt.subplots(len(ex), len(show) + 1, figsize=(3.2 * (len(show) + 1), 3.4 * len(ex)))

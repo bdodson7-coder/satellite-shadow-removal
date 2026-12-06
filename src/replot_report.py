@@ -252,8 +252,8 @@ def fig15():
     fig.savefig(os.path.join(FIGS, "fig15_synthetic_removal_report.png"), dpi=220); plt.close(fig)
 
 
-# Report figure number -> (pipeline file, short name). Pipeline names stay as they are (the website and
-# other scripts use them); figures/report/ holds copies numbered the way the report numbers them.
+# Report figure number -> (pipeline file, short name). Pipeline names stay as they are (other scripts
+# use them); figures/report/ holds copies numbered the way the report numbers them.
 REPORT_FIGS = {1: ("fig01_samples", "samples"), 2: ("fig02_shadow_share", "shadow_share"),
                3: ("fig03_color_histograms", "color_histograms"), 4: ("fig04_tuning", "tuning"),
                5: ("fig05_f1_by_city", "f1_by_city"), 6: ("fig06_ablation", "ablation"),
