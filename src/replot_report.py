@@ -235,9 +235,9 @@ def fig14():
 
 def fig15():
     """Synthetic removal test, cut to 4 columns. Panels are cropped from the full 6-column figure that
-    removal.py saves (kept in figures/_original_wide/), so the slow synthetic test is not re-run."""
+    removal.py saves (figures/fig15_synthetic_removal.png), so the slow synthetic test is not re-run."""
     from PIL import Image
-    a = np.asarray(Image.open(os.path.join(FIGS, "_original_wide", "fig15_synthetic_removal.png")).convert("RGB"))
+    a = np.asarray(Image.open(os.path.join(FIGS, "fig15_synthetic_removal.png")).convert("RGB"))
     xs = [(20, 371), (391, 741), (761, 1112), (1503, 1853)]     # original, shadowed, mean+std, border gain (true)
     ys = [(119, 470), (485, 835), (851, 1201)]                  # Chicago, Miami, Phoenix
     cols = ["Original\n(ground truth)", "With synthetic\nshadow", "Mean + std\nmatching", "Border gain\n(final method)"]
